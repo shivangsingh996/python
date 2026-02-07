@@ -1,0 +1,5 @@
+fnum=input('a=')
+snum=input('b=')
+print('a+b=',int(fnum)+int(snum))
+result=int(fnum)+int(snum)
+print(result)
